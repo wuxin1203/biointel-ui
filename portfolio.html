@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1730">
+<meta name="description" content="苏舒鑫的 AI 产品作品集，展示 BioIntelOS、Cohort Data Agent、心晴与飞雪友情人格测试等产品实践。">
+<title>苏舒鑫｜AI 产品作品集</title>
+<style>
+:root{--navy:#0b1730;--navy2:#102447;--blue:#356df3;--cyan:#58c6d8;--ink:#17243a;--muted:#65738a;--line:#e2e9f2;--paper:#f5f8fc;--white:#fff;--pale:#edf3ff;--green:#1d8a73;--shadow:0 18px 55px rgba(18,39,75,.09)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}a:hover{color:var(--blue)}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}.topbar{position:sticky;top:0;z-index:20;background:rgba(10,22,44,.94);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.1);color:#fff}.nav{height:64px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-size:14px;font-weight:750;letter-spacing:.08em}.brand span{color:#79d8e5}.navlinks{display:flex;gap:24px;font-size:13px;color:#c6d1e4}.navlinks a:hover{color:#fff}.hero{background:radial-gradient(circle at 78% 24%,rgba(69,135,255,.28),transparent 28%),radial-gradient(circle at 12% 100%,rgba(49,191,202,.16),transparent 34%),linear-gradient(120deg,#0a1630,#10294d 65%,#12365b);color:#fff;padding:76px 0 66px;overflow:hidden}.eyebrow{font-size:11px;font-weight:800;letter-spacing:.2em;color:#82d7e2;text-transform:uppercase}.hero h1{font-size:clamp(34px,5.2vw,58px);line-height:1.17;letter-spacing:-.04em;margin:20px 0 18px;max-width:800px}.hero p{font-size:16px;color:#c5d3e8;max-width:720px;margin:0}.hero-tags{display:flex;flex-wrap:wrap;gap:9px;margin-top:28px}.tag{font-size:12px;padding:7px 12px;border:1px solid rgba(255,255,255,.22);border-radius:999px;color:#e0eafa;background:rgba(255,255,255,.06)}.hero-foot{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:42px}.hero-note{font-size:12px;color:#9fb1cc}.hero-link{display:inline-flex;align-items:center;gap:10px;background:#fff;color:#122444;padding:12px 17px;border-radius:10px;font-size:13px;font-weight:750;box-shadow:0 8px 28px rgba(0,0,0,.18)}.hero-link:hover{color:#122444;transform:translateY(-1px)}.section{padding:62px 0}.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:24px}.kicker{font-size:11px;font-weight:800;letter-spacing:.16em;color:var(--blue);text-transform:uppercase}.section h2{font-size:28px;line-height:1.25;margin:7px 0 0;letter-spacing:-.025em}.section-intro{max-width:520px;color:var(--muted);font-size:13px;margin:0}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:-1px}.metric{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 18px;box-shadow:0 8px 28px rgba(18,39,75,.035)}.metric strong{display:block;font-size:29px;line-height:1.1;color:var(--navy);letter-spacing:-.04em}.metric span{display:block;margin-top:7px;color:var(--muted);font-size:12px}.case{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);margin-top:20px}.case-top{padding:26px 28px 22px;display:flex;justify-content:space-between;gap:20px;align-items:flex-start;border-bottom:1px solid var(--line)}.case-index{font-size:11px;letter-spacing:.16em;color:var(--blue);font-weight:850}.case h3{font-size:23px;margin:5px 0 6px;line-height:1.3}.case-sub{color:var(--muted);font-size:13px;margin:0;max-width:700px}.status{white-space:nowrap;font-size:11px;border-radius:999px;padding:6px 10px;background:#eef4ff;color:#315dc3;font-weight:750}.status.green{background:#eaf7f3;color:#16745e}.status.gray{background:#f1f3f6;color:#65738a}.case-body{padding:25px 28px 28px}.two-col{display:grid;grid-template-columns:1.12fr .88fr;gap:24px}.label{font-size:11px;color:#8290a4;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px}.body-copy{font-size:13px;color:#4e5d73;margin:0}.bullet-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:16px}.bullet{border:1px solid var(--line);border-radius:11px;padding:13px 14px;background:#fbfcfe}.bullet b{display:block;font-size:13px;margin-bottom:4px}.bullet span{display:block;color:var(--muted);font-size:12px}.proof{background:#f6f9fd;border:1px solid var(--line);border-radius:14px;padding:17px}.proof ul{margin:0;padding-left:17px;color:#526178;font-size:12px}.proof li+li{margin-top:7px}.links{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}.link{display:inline-flex;align-items:center;gap:7px;padding:9px 12px;border:1px solid #d7e1f0;border-radius:9px;color:#254d9b;font-size:12px;font-weight:700;background:#fff}.link.primary{background:var(--navy);border-color:var(--navy);color:#fff}.link:hover{border-color:var(--blue);color:var(--blue)}.link.primary:hover{color:#fff;background:#183968}.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:16px}.step{position:relative;border:1px solid var(--line);border-radius:12px;padding:13px;background:#fbfcfe;min-height:90px}.step em{font-style:normal;font-size:10px;color:var(--blue);font-weight:850;letter-spacing:.1em}.step b{display:block;font-size:12px;margin-top:5px}.step small{display:block;color:var(--muted);font-size:11px;margin-top:4px}.principle{margin-top:17px;padding:14px 16px;border-left:3px solid var(--blue);background:#f1f5ff;border-radius:0 10px 10px 0;color:#23427a;font-size:13px;font-weight:750}.scope{margin-top:14px;font-size:11px;color:#78869b}.feature-list{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}.feature{border:1px solid var(--line);border-radius:11px;padding:13px}.feature b{display:block;font-size:12px}.feature span{display:block;font-size:11px;color:var(--muted);margin-top:4px}.mini-stat{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.mini-stat span{font-size:11px;padding:6px 9px;background:#f1f5fb;border-radius:7px;color:#53627a}.case-note{margin-top:14px;color:#6e7c91;font-size:11px}.secondary-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.secondary{background:#fff;border:1px solid var(--line);border-radius:18px;padding:23px;box-shadow:0 10px 35px rgba(18,39,75,.045)}.secondary h3{font-size:19px;margin:5px 0 8px}.secondary p{font-size:12px;color:var(--muted);margin:0}.secondary .links{margin-top:14px}.evidence{background:var(--navy);color:#fff;border-radius:18px;padding:26px 28px;margin-top:20px}.evidence h3{font-size:18px;margin:0 0 13px}.evidence-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.evidence-item{border-top:1px solid rgba(255,255,255,.18);padding-top:12px}.evidence-item b{font-size:12px;display:block}.evidence-item span{font-size:11px;color:#b9c8dc;display:block;margin-top:5px}.footer{padding:30px 0 44px;color:#8390a4;font-size:11px}.footer-inner{border-top:1px solid var(--line);padding-top:20px;display:flex;justify-content:space-between;gap:18px}.muted-link{color:#4b6590;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:800px){.navlinks{gap:12px}.metrics{grid-template-columns:repeat(2,1fr)}.two-col{grid-template-columns:1fr}.flow{grid-template-columns:repeat(2,1fr)}.feature-list{grid-template-columns:repeat(2,1fr)}.evidence-grid{grid-template-columns:1fr 1fr}.hero-foot{align-items:flex-start;flex-direction:column}.section-head{align-items:flex-start;flex-direction:column}.case-top{padding:22px 20px}.case-body{padding:21px 20px}.case h3{font-size:20px}}
+@media(max-width:520px){.wrap{width:min(100% - 28px,1120px)}.nav{height:58px}.navlinks{font-size:11px;gap:10px}.brand{font-size:12px}.hero{padding:56px 0 48px}.hero h1{font-size:35px}.hero p{font-size:14px}.section{padding:46px 0}.section h2{font-size:24px}.metrics{gap:9px}.metric{padding:15px}.metric strong{font-size:25px}.bullet-grid,.secondary-grid{grid-template-columns:1fr}.flow{gap:8px}.step{min-height:84px;padding:11px}.feature-list{grid-template-columns:1fr}.evidence{padding:22px 19px}.evidence-grid{grid-template-columns:1fr}.footer-inner{flex-direction:column}.case-top{gap:10px;flex-direction:column}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="brand" href="#top">SU SHUXIN <span>／</span> PRODUCT PORTFOLIO</a>
+    <nav class="navlinks" aria-label="页面导航">
+      <a href="#biointel">BioIntelOS</a><a href="#cohort">Cohort Agent</a><a href="#xinqing">心晴</a><a href="#more">更多案例</a>
+    </nav>
+  </div>
+</header>
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow">AI PRODUCT · HEALTHCARE · LIFE SCIENCE</div>
+    <h1>把生命科学问题，<br>转化为可执行的 AI 产品流程。</h1>
+    <p>苏舒鑫｜AI 产品经理实习生经历与独立产品实践。聚焦医疗健康、生命科学数据平台与 AI Agent 工作流，展示从真实场景理解、需求拆解、产品方案设计到原型、测试和迭代的项目证据。</p>
+    <div class="hero-tags">
+      <span class="tag">AI Healthcare Product</span><span class="tag">AI Research Platform</span><span class="tag">Agent / Skill / Workflow</span><span class="tag">Scientific Data</span>
+    </div>
+    <div class="hero-foot">
+      <div class="hero-note">SELECTED WORKS · 2026<br>页面中的项目阶段与个人职责均按可核实材料标注。</div>
+      <a class="hero-link" href="#biointel">浏览代表项目 <span aria-hidden="true">↘</span></a>
+    </div>
+  </div>
+</section>
+<section class="section" style="padding-bottom:30px">
+  <div class="wrap">
+    <div class="section-head">
+      <div><div class="kicker">At a glance</div><h2>产品实践概览</h2></div>
+      <p class="section-intro">以可检查的交付物为主，不使用未经验证的 DAU、转化率或模型性能提升等商业指标。</p>
+    </div>
+    <div class="metrics">
+      <div class="metric"><strong>1 + 3</strong><span>BioIntelOS 平台主页及数据库核心页面</span></div>
+      <div class="metric"><strong>10+</strong><span>论文生成相关测试案例</span></div>
+      <div class="metric"><strong>30+</strong><span>功能问题与 Bug 反馈</span></div>
+      <div class="metric"><strong>7 页</strong><span>Cohort Data Agent 网页原型</span></div>
+    </div>
+  </div>
+</section>
+<section class="section" id="biointel">
+<div class="wrap">
+  <article class="case">
+    <div class="case-top">
+      <div><div class="case-index">01 / AI RESEARCH PLATFORM</div><h3>BioIntelOS｜生命科学 AI 科研平台</h3><p class="case-sub">围绕科研人员的数据检索、资源管理与 AI 辅助分析需求，参与平台功能设计、科研 Skill 场景建设、功能测试及产品交付。</p></div>
+      <span class="status green">实习项目 · 产品页面可访问</span>
+    </div>
+    <div class="case-body">
+      <div class="two-col">
+        <div>
+          <div class="label">Role & contribution</div>
+          <p class="body-copy"><b>深圳数说智能科技有限公司｜AI 产品经理实习生｜2026.02—2026.06</b></p>
+          <div class="bullet-grid">
+            <div class="bullet"><b>需求梳理与 PRD</b><span>参与论文生成、单细胞分析、数据查询等科研场景的需求梳理与功能定义。</span></div>
+            <div class="bullet"><b>产品与交互设计</b><span>完成 1 个平台主页及 3 个数据库核心页面的 UI 与交互设计交付。</span></div>
+            <div class="bullet"><b>Skill / Workflow</b><span>参与论文生成、单细胞分析 Skill 场景；搭建小鼠造血 Demo Skill，衔接标准分析流程与 AI 能力。</span></div>
+            <div class="bullet"><b>测试与迭代</b><span>完成 10+ 篇论文生成测试，反馈 30+ 项功能问题 / Bug，并参与修改后的复测。</span></div>
+          </div>
+        </div>
+        <aside class="proof">
+          <div class="label">Deliverables & evidence</div>
+          <ul>
+            <li>平台主页；Data Overview、Data Search、My Workspace 三个数据库页面。</li>
+            <li>参与 GEO 资源接入与整理：1000+ 数据集、约 1 TB 数据；参与 PubMed 等文献数据接入。</li>
+            <li>3 个产品演示视频、2 份产品 PPT、3 篇公众号文章及多模块帮助文档。</li>
+            <li>仓库当前包含可访问的前端页面原型；不将原型等同于生产环境完整服务。</li>
+          </ul>
+          <div class="mini-stat"><span>需求分析</span><span>交互原型</span><span>Skill 测试</span><span>产品迭代</span></div>
+        </aside>
+      </div>
+      <div class="links">
+        <a class="link primary" href="https://wuxin1203.github.io/biointel-ui/biointel-landing-v2.html" target="_blank" rel="noopener">平台主页预览 ↗</a>
+        <a class="link" href="https://wuxin1203.github.io/biointel-ui/dashboard_v2.html" target="_blank" rel="noopener">Data Overview ↗</a>
+        <a class="link" href="https://wuxin1203.github.io/biointel-ui/dataset-ai.html" target="_blank" rel="noopener">Data Search ↗</a>
+        <a class="link" href="https://wuxin1203.github.io/biointel-ui/dataset-workspace.html" target="_blank" rel="noopener">My Workspace ↗</a>
+        <a class="link" href="https://github.com/wuxin1203/biointel-ui" target="_blank" rel="noopener">GitHub 源码 ↗</a>
+      </div>
+    </div>
+  </article>
+</div>
+</section>
+<section class="section" id="cohort" style="padding-top:8px">
+<div class="wrap">
+  <article class="case">
+    <div class="case-top">
+      <div><div class="case-index">02 / AI AGENT PRODUCT DESIGN</div><h3>Cohort Data Agent｜科研队列数据工作台</h3><p class="case-sub">从纵向体检与问卷数据处理中的真实重复劳动出发，将字段核对、数据清洗、队列更新和跨表合并抽象为可审阅、可追溯、可复跑的产品流程。</p></div>
+      <span class="status">PRD v0.4 · 原型评审稿</span>
+    </div>
+    <div class="case-body">
+      <div class="two-col">
+        <div>
+          <div class="label">Problem → product solution</div>
+          <p class="body-copy">研究团队持续接收年度主表、长随访表、增量导出和不同版本问卷。字段含义、记录粒度、缺失与异常处理、样本关联及版本追溯依赖人工反复核对。产品目标是让用户先确认任务和规则，再预览影响，最后执行并审阅结果。</p>
+          <div class="principle">核心产品原则：先看影响，再执行；执行后能够复核。</div>
+          <div class="label" style="margin-top:19px">Seven-page prototype flow</div>
+          <div class="flow">
+            <div class="step"><em>01</em><b>项目首页</b><small>选择更新队列或构建分析数据集</small></div>
+            <div class="step"><em>02</em><b>导入与确认</b><small>识别文件角色、记录粒度与字段映射</small></div>
+            <div class="step"><em>03</em><b>队列更新预览</b><small>解释新增、重复、冲突和缺键</small></div>
+            <div class="step"><em>04</em><b>独立清洗预览</b><small>查看规则命中、置空影响和纳入变化</small></div>
+            <div class="step"><em>05</em><b>独立合并预览</b><small>确认匹配字段、时间窗与输出粒度</small></div>
+            <div class="step"><em>06</em><b>清洗后合并</b><small>绑定两侧清洗产物，支持局部重试</small></div>
+            <div class="step"><em>07</em><b>审阅、发布与复跑</b><small>交付数据、质控、明细和运行记录</small></div>
+          </div>
+        </div>
+        <aside class="proof">
+          <div class="label">My product work</div>
+          <ul>
+            <li>从真实数据处理任务中梳理用户角色、核心场景与关键痛点。</li>
+            <li>设计队列更新、独立清洗、独立合并、清洗后合并四类任务路径。</li>
+            <li>定义 Agent 任务草稿、规则确认、预览反馈、人工复核和发布权限。</li>
+            <li>完成产品功能架构、PRD v0.4、七页网页原型及跨页面验收条件。</li>
+          </ul>
+          <div class="label" style="margin-top:18px">AI 与程序的职责边界</div>
+          <p class="body-copy">AI 用于理解任务、拟定方案和解释结果；用户确认关键口径后，由程序按明确规则执行计算。模型不可用时，保留表单路径继续完成任务。</p>
+          <p class="scope">一期聚焦体检与问卷。组学关联、跨版本量表计分及专项建模等不作为一期已交付功能；该项目目前是 PRD 与原型设计，不是已上线 Agent。</p>
+        </aside>
+      </div>
+      <div class="links">
+        <a class="link primary" href="https://github.com/wuxin1203" target="_blank" rel="noopener">GitHub 主页 ↗</a>
+        <a class="link" href="#cohort-scope">查看项目范围与验收思路 ↓</a>
+      </div>
+      <div id="cohort-scope" class="evidence">
+        <h3>产品验收设计</h3>
+        <div class="evidence-grid">
+          <div class="evidence-item"><b>数据处理可对账</b><span>固定批次验证新增、重复、冲突、缺键分类；清洗前后核对规则命中、缺失率分子分母和纳入名单。</span></div>
+          <div class="evidence-item"><b>关联规则可解释</b><span>检查匹配字段、时间窗口、多候选、重复答卷及输出记录粒度；保留未匹配与歧义明细。</span></div>
+          <div class="evidence-item"><b>交付结果可复跑</b><span>冻结输入、规则版本和确认记录；验证历史任务复跑、模板复用、异常重试与版本追溯。</span></div>
+        </div>
+      </div>
+      <p class="case-note">材料依据：科研队列数据工作台 PRD v0.4 评审稿（2026-11-26）。为保护研究数据与内部材料，本页面展示经整理的产品案例摘要，不公开原始队列文件或完整内部评审文档。</p>
+    </div>
+  </article>
+</div>
+</section>
+<section class="section" id="xinqing" style="padding-top:8px">
+<div class="wrap">
+  <article class="case">
+    <div class="case-top">
+      <div><div class="case-index">03 / INDEPENDENT PRODUCT</div><h3>心晴｜情绪日记与自我关怀</h3><p class="case-sub">独立设计与迭代的个人情绪记录 Web 产品，围绕日记记录、情绪回顾、时间导航与数据可迁移性组织核心体验。</p></div>
+      <span class="status green">正式版在线</span>
+    </div>
+    <div class="case-body">
+      <div class="two-col">
+        <div>
+          <div class="label">Product features</div>
+          <div class="feature-list">
+            <div class="feature"><b>个性化空间</b><span>昵称、空间名称、主题与心情联动插画。</span></div>
+            <div class="feature"><b>日记管理</b><span>新建、编辑、补记、重要时刻及关键词筛选。</span></div>
+            <div class="feature"><b>情绪气象</b><span>日 / 周情绪视图，洞察可回到原始记录。</span></div>
+            <div class="feature"><b>时间长河</b><span>时间轴、日历、列表缩放与回看补充。</span></div>
+            <div class="feature"><b>关怀反馈</b><span>呼吸、轻活动与反馈关联日记。</span></div>
+            <div class="feature"><b>数据迁移</b><span>导入预览、重复与冲突处理、完整导出。</span></div>
+          </div>
+        </div>
+        <aside class="proof">
+          <div class="label">Product & engineering evidence</div>
+          <ul>
+            <li>正式版与独立测试版分别部署，使用不同本地存储键，避免测试数据覆盖正式记录。</li>
+            <li>围绕日期校验、旧版迁移、重复导入、冲突保留、回看补充、情绪统计与数据安全编写 11 项自动化测试。</li>
+            <li>不同设备与域名之间不自动同步，通过导入 / 导出迁移数据。</li>
+            <li>AI 对话支持用户配置自有服务端接口；未内置模型服务，不将接口配置描述为已接入 AI 模型。</li>
+          </ul>
+          <div class="mini-stat"><span>独立产品设计</span><span>交互与数据管理</span><span>自动化测试</span></div>
+        </aside>
+      </div>
+      <div class="links">
+        <a class="link primary" href="https://wuxin1203.github.io/xinqing-mood-diary/" target="_blank" rel="noopener">体验正式版 ↗</a>
+        <a class="link" href="https://github.com/wuxin1203/xinqing-mood-diary" target="_blank" rel="noopener">正式版源码 ↗</a>
+        <a class="link" href="https://wuxin1203.github.io/xinqing-mood-lab/" target="_blank" rel="noopener">独立测试站 ↗</a>
+        <a class="link" href="https://github.com/wuxin1203/xinqing-mood-lab" target="_blank" rel="noopener">测试版源码 ↗</a>
+      </div>
+    </div>
+  </article>
+</div>
+</section>
+<section class="section" id="more" style="padding-top:8px">
+<div class="wrap">
+  <div class="section-head">
+    <div><div class="kicker">Additional case</div><h2>补充产品案例</h2></div>
+    <p class="section-intro">作为独立项目展示交互设计、测试验证和交付意识；不与心晴项目混为一谈。</p>
+  </div>
+  <div class="secondary-grid">
+    <article class="secondary">
+      <div class="case-index">04 / INTERACTIVE MINI TOOL</div>
+      <h3>飞雪友情人格测试</h3>
+      <p>小红书互动测评工具。围绕十道情境题、选项计分、结果画像、个性化解读与海报导出设计完整体验。</p>
+      <div class="mini-stat"><span>10 道情境题</span><span>40 个选项</span><span>9 档结果</span></div>
+      <div class="label" style="margin-top:18px">测试与交付</div>
+      <p>完成题目计分逻辑全组合校验、选项随机顺序测试、模拟器答题与结果流程、海报导出及窄屏布局检查。平台 ZIP 校验和模拟器测试已完成；正式发布尚未完成。</p>
+      <p class="case-note">该项目与心晴为两个独立产品。当前没有可公开核验的源码仓库或正式发布链接。</p>
+    </article>
+    <article class="secondary">
+      <div class="case-index">PRODUCT APPROACH</div>
+      <h3>从场景到交付的工作方法</h3>
+      <p>以实际使用任务为起点，将复杂问题拆成用户可理解、研发可执行、结果可验收的产品模块。</p>
+      <div class="feature-list" style="grid-template-columns:1fr 1fr">
+        <div class="feature"><b>理解场景</b><span>用户、任务、数据与约束</span></div>
+        <div class="feature"><b>定义方案</b><span>信息架构、流程、交互与边界</span></div>
+        <div class="feature"><b>验证产品</b><span>测试用例、异常场景与验收条件</span></div>
+        <div class="feature"><b>沉淀交付</b><span>PRD、原型、文档与可复用规则</span></div>
+      </div>
+    </article>
+  </div>
+</div>
+</section>
+<section class="section" style="padding-top:0">
+<div class="wrap">
+  <div class="evidence">
+    <h3>项目真实性与职责边界</h3>
+    <div class="evidence-grid">
+      <div class="evidence-item"><b>BioIntelOS</b><span>真实实习经历。本人参与产品需求、页面交互、Skill Demo、测试与资料交付；不宣称独立负责整个产品或生产系统。</span></div>
+      <div class="evidence-item"><b>Cohort Data Agent</b><span>PRD 与七页原型设计成果。当前作为产品方案案例展示，不描述为正式部署或已上线 Agent。</span></div>
+      <div class="evidence-item"><b>心晴 / 飞雪</b><span>独立产品实践。心晴正式版可访问；飞雪完成上传校验与模拟器测试，正式发布状态单独标注。</span></div>
+    </div>
+  </div>
+</div>
+</section>
+</main>
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <span>苏舒鑫 · AI 产品作品集 · Last updated 2026.12</span>
+    <span><a class="muted-link" href="https://github.com/wuxin1203" target="_blank" rel="noopener">GitHub：wuxin1203</a></span>
+  </div>
+</footer>
+</body>
+</html>
