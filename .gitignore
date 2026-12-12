@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Node / frontend
+node_modules/
+dist/
+build/
+.cache/
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Private/raw data: keep only explicitly approved synthetic samples
+data/private/
+data/raw/
+data/processed/
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.rds
+*.RData
+*.fastq
+*.bam
+*.bai
+*.vcf
+*.vcf.gz
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
